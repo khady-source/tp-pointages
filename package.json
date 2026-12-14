@@ -1,0 +1,26 @@
+{
+  "name": "tp-pointages",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "type": "module",
+"scripts": {
+  "dev": "tsx watch src/index.ts",
+  "db:schema": "docker cp sql/schema.sql tp-pointages-db:/schema.sql && docker exec tp-pointages-db psql -U postgres -d pointages -f /schema.sql"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "dotenv": "^18.0.10",
+    "graphql": "^16.15.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
